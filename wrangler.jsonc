@@ -4,5 +4,12 @@
   "compatibility_date": "2026-12-04",
   "assets": {
     "directory": "./public"
-  }
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "barbershop-db",
+      "database_id": "a3c42b42-4095-4161-b7b0-a213d1b16498"
+    }
+  ]
 }
